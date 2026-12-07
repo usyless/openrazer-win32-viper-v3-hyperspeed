@@ -130,6 +130,7 @@ endif()
 add_executable(v3-hyperspeed WIN32
     src/main.cpp
     resources/app.rc
+    resources/app.manifest
 )
 set_target_properties(v3-hyperspeed PROPERTIES CXX_SCAN_FOR_MODULES OFF)
 target_link_libraries(v3-hyperspeed PRIVATE
